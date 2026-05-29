@@ -1,0 +1,116 @@
+.footer-content
+{
+    background-color: #1f2937;
+    color: white;
+    font: Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    margin: 0;
+    width: 100%;
+}
+header
+{
+    background-color: #1f2937;
+    color: white;
+    font: Roboto, sans-serif;
+    margin: 0px auto;
+    padding: 30px 200px;
+}
+.navbar
+{
+    display: flex;
+}
+.nav-content
+{
+    flex-direction: row;
+    text-decoration: none;
+    color: white;
+    margin: 0px 10px;
+    justify-content: right;
+}
+.quote
+{
+    background-color: #e5e7eb;
+    font-size: 36px;
+    color: #1f2937;
+    text-align: center;
+}
+.get-started
+{
+    background-color: #3882f6;
+    color: white;
+    margin: 80px;
+    border-radius: 5px;
+    padding: 40px 80px;
+}
+.button1
+{
+    background-color: #3882f6;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 50px;
+    align-self: flex-start;
+
+}
+.button2
+{
+    background-color: #3882f6;
+    color: white;
+    border-radius: 5px;
+    border: 2px solid white;
+    padding: 10px 50px;
+}
+.feature-section
+{
+    display: flex;
+    flex-direction: row;
+    margin: 80px;
+}
+.feature
+{
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+h2
+{
+    color: #1f2937;
+    font-size: 36px;
+}
+.Hero-Section
+{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+.content
+{
+    display: flex;              
+    flex-direction: column;
+    
+}
+.image
+{
+    flex: 1;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    flex-shrink: 0;
+    background-color: grey;
+    height: 250px;
+    width: 500px;
+}
+.img_feature
+{
+    height: 200px;
+    width: 200px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    border: 5px solid #3882f6;
+}
