@@ -22,10 +22,20 @@ header
 .navbar
 {
     display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.header-top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+   
+}
+.nav-left{
+   font: bold;
 }
 .nav-content
-{
-    flex-direction: row;
+{  
     text-decoration: none;
     color: white;
     margin: 0px 10px;
@@ -102,7 +112,7 @@ h2
     justify-content: center; 
     align-items: center;
     flex-shrink: 0;
-    background-color: grey;
+    background-color: rgb(98, 97, 102);
     height: 250px;
     width: 500px;
 }
@@ -114,3 +124,5 @@ h2
     border-radius: 20px;
     border: 5px solid #3882f6;
 }
+
+
